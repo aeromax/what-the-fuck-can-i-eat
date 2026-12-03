@@ -9,14 +9,14 @@
     {
       "name": "FDA RSS",
       "reachable": true,
-      "note": "14 records; skipped 0 pet, 0 unparseable, 0 unreachable",
-      "count": 14
+      "note": "13 records; skipped 0 pet, 0 unparseable, 0 unreachable",
+      "count": 13
     },
     {
       "name": "FSIS",
       "reachable": true,
-      "note": "3 of 2035 records included",
-      "count": 3
+      "note": "4 of 2036 records included",
+      "count": 4
     }
   ]
 }
