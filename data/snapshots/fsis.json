@@ -1,5 +1,37 @@
 [
  {
+  "field_title": "FSIS Issues Public Health Alert for Ready-To-Eat Sweet Italian Chicken Sausage Product Due to Misbranding and Undeclared Allergens",
+  "field_recall_number": "PHA-120222025-001",
+  "field_recall_url": "http://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-ready-eat-sweet-italian-chicken-sausage-product-due",
+  "field_recall_classification": "Public Health Alert",
+  "field_recall_date": "2026-12-04",
+  "langcode": "English",
+  "field_active_notice": "True",
+  "field_summary": "<p><strong>WASHINGTON, Dec. 4, 2026 –</strong> The U.S. Department of Agriculture’s Food Safety and Inspection Service (FSIS) is issuing a public health alert for ready-to-eat (RTE) sweet Italian chicken sausage product due to misbranding and undeclared allergens. The product labeled as sweet Italian chicken sausage may actually contain roasted garlic and asiago chicken sausage, which contains milk, a known allergen, which is not declared on the product label. A recall was not requested because the products are no longer available for purchase.</p>\n<p>The RTE product labeled as sweet Italian chicken sausage that may contain roasted garlic and asiago chicken sausage was produced on November 15, 2026. The following product is subject to the public health alert [<a href=\"/sites/default/files/food_label_pdf/2026-12/PHA-12042026-Product-Labels.pdf\">view labels</a>]:</p>\n<p>•&nbsp;&nbsp;&nbsp;&nbsp;12-oz. plastic vacuum-sealed packages with a cardboard label containing “SAUSAGES BY amylu ORGANIC Chicken Sausages Sweet Italian” and “USE OR FREEZE BY: 02/04/2027” printed on the plastic packaging.</p>\n<p>The product subject to the public health alert bears establishment number “P-8993” inside the USDA mark of inspection and printed on the plastic packaging. These items were shipped to Harris Teeter locations in North Carolina.</p>\n<p>The problem was discovered when the establishment received two consumer complaints reporting the presence of cheese in product labeled as sweet Italian chicken sausage.</p>\n<p>There have been no confirmed reports of adverse reactions due to consumption of these products. Anyone concerned about a reaction should contact a health care provider.&nbsp;<br><br>FSIS is concerned that some product may be in consumers’ refrigerators. Consumers who have purchased these products are urged not to consume them. These products should be thrown away or returned to the place of purchase.<br>&nbsp;<br>Consumers and members of the media with questions about the public health alert can contact Amylu Foods, LLC, at 800-233-9629 or <a href=\"mailto:Info@amylufoods.com\">Info@amylufoods.com</a>.&nbsp;</p>\n<p>Consumers with food safety questions can call the toll-free USDA Meat and Poultry Hotline at 888-MPHotline (888-674-6854) or send a question via email to <a href=\"mailto:MPHotline@usda.gov\">MPHotline@usda.gov</a>. For consumers that need to report a problem with a meat, poultry, or egg product, the online Electronic Consumer Complaint Monitoring System can be accessed 24 hours a day at <a href=\"https://foodcomplaint.fsis.usda.gov/eCCF/\">https://foodcomplaint.fsis.usda.gov/eCCF/</a>.&nbsp;</p>\n",
+  "field_recall_reason": [
+   "Misbranding",
+   "Unreported Allergens"
+  ],
+  "field_states": [
+   "North Carolina"
+  ],
+  "field_product_items": [
+   "•\t12-oz. plastic vacuum-sealed packages with a cardboard label containing “SAUSAGES BY amylu ORGANIC Chicken Sausages Sweet Italian” and “USE OR FREEZE BY: 02/04/2027” printed on the plastic packaging."
+  ],
+  "field_establishment": [
+   "Amylu Foods, LLC"
+  ],
+  "field_labels": [
+   "PHA-12042026-Product-Labels"
+  ],
+  "field_distro_list": [],
+  "field_processing": [
+   "Fully Cooked - Not Shelf Stable"
+  ],
+  "field_recall_type": "Public Health Alert",
+  "field_year": "2026"
+ },
+ {
   "field_title": "Century Packing Corp Recalls Chicken Vienna Sausage Products Containing an Ineligible Ingredient Imported from the People’s Republic of China",
   "field_recall_number": "029-2026",
   "field_recall_url": "http://www.fsis.usda.gov/recalls-alerts/century-packing-corp-recalls-chicken-vienna-sausage-products-containing-ineligible",
