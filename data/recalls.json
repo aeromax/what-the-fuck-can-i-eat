@@ -1536,30 +1536,5 @@
     "mergedFrom": [],
     "headline": null,
     "avoidLine": null
-  },
-  {
-    "id": "fsis:pha-11062026-01",
-    "product": "• Clear vacuum-packed packages of 6-piece “Bami Rolls” with “BEST BY” October 2027 and lot codes BR-2026-01 and BR-2026-02. • Clear vacuum-packed packages of 10-piece “Saté Kroketten” with “BEST BY” October 2027 and lot code SK-1026-01. • Clear vacuum-packed packages of 12-piece “Bitterballen” with “BEST BY” October 2027 and lot code BB-1026-01.",
-    "displayName": null,
-    "brand": "",
-    "company": "BETTERBALLEN FOODS LLC",
-    "reason": "Unreported Allergens",
-    "announcedDate": "2026-11-06",
-    "classification": "Public Health Alert",
-    "retailers": [],
-    "states": [
-      "Georgia",
-      "South Carolina"
-    ],
-    "distributionRaw": "Georgia, South Carolina, Nationwide",
-    "nationwide": true,
-    "countryOfOrigin": null,
-    "lotCodes": [],
-    "source": "fsis",
-    "sourceUrl": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-meat-and-poultry-products-due-misbranding-and",
-    "confidence": "verified",
-    "mergedFrom": [],
-    "headline": null,
-    "avoidLine": null
   }
 ]
