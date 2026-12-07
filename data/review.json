@@ -2,6 +2,134 @@
   {
     "why": "same company but the products do not clearly match",
     "scores": {
+      "company": 0.6666666666666666,
+      "product": 0.25,
+      "sharedProductTokens": 2,
+      "reason": 0.3333333333333333,
+      "sharedLotCodes": 0,
+      "brandMatch": false
+    },
+    "records": [
+      {
+        "id": "openfda:h-0240-2027",
+        "product": "Sanniu Evergreen Biscuits; Net Wt. 400g/bag (20 bags/carton) UPC: 3010792044 (carton) UPC: N/A (5kg bulk container)",
+        "displayName": null,
+        "brand": "",
+        "company": "Shanghai Sanniu Food Co., Ltd",
+        "reason": "Undeclared allergen ingredients (milk, shellfish)",
+        "announcedDate": "2026-11-25",
+        "classification": "Class I",
+        "retailers": [],
+        "states": [
+          "California",
+          "Illinois",
+          "Massachusetts",
+          "New York"
+        ],
+        "distributionRaw": "Product was distributed to 14 US importers located in California, Illinois, Massachusetts, and New York.",
+        "nationwide": false,
+        "countryOfOrigin": null,
+        "lotCodes": [
+          "Lot codes: All lots before 13/OCT2027"
+        ],
+        "source": "openfda",
+        "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0240-2027%22",
+        "confidence": "verified",
+        "mergedFrom": [],
+        "headline": null,
+        "avoidLine": null
+      },
+      {
+        "id": "fdaRss:shanghai-san-niu-food-co-ltd-recalling-sanniu-evergeen-biscuits-due-undeclared-milk-and-sanniu-salt",
+        "product": "Sanniu Evergreen Biscuits and Sanniu Salt and Pepper Soda Biscuits",
+        "displayName": null,
+        "brand": "Sanniu",
+        "company": "Shanghai San Niu Food Co., Ltd",
+        "reason": "Undeclared Milk and Shrimp",
+        "announcedDate": "2026-11-20",
+        "classification": null,
+        "retailers": [],
+        "states": [],
+        "distributionRaw": null,
+        "nationwide": false,
+        "countryOfOrigin": null,
+        "lotCodes": [],
+        "source": "fdaRss",
+        "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/shanghai-san-niu-food-co-ltd-recalling-sanniu-evergeen-biscuits-due-undeclared-milk-and-sanniu-salt",
+        "confidence": "extracted",
+        "mergedFrom": [],
+        "headline": null,
+        "avoidLine": null
+      }
+    ]
+  },
+  {
+    "why": "same company but the products do not clearly match",
+    "scores": {
+      "company": 1,
+      "product": 0.375,
+      "sharedProductTokens": 3,
+      "reason": 0.2222222222222222,
+      "sharedLotCodes": 0,
+      "brandMatch": false
+    },
+    "records": [
+      {
+        "id": "openfda:h-0260-2027",
+        "product": "Priano Protein Carbonara Tortelloni, 9 oz. plastic unit GTIN 4069366427872",
+        "displayName": null,
+        "brand": "",
+        "company": "ALDI INC.",
+        "reason": "Product was exposed to temperatures that may allow growth of pathogens including Clostridium botulinum",
+        "announcedDate": "2026-12-02",
+        "classification": "Class II",
+        "retailers": [],
+        "states": [
+          "Alabama",
+          "Georgia",
+          "North Carolina",
+          "South Carolina"
+        ],
+        "distributionRaw": "The recalled products were sold at select ALDI stores in Alabama, Georgia, North Carolina and South Carolina",
+        "nationwide": false,
+        "countryOfOrigin": null,
+        "lotCodes": [
+          "T9101926 Best if Used By 12/18/2026"
+        ],
+        "source": "openfda",
+        "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0260-2027%22",
+        "confidence": "verified",
+        "mergedFrom": [],
+        "headline": null,
+        "avoidLine": null
+      },
+      {
+        "id": "fdaRss:aldi-recalls-priano-protein-carbonara-tortelloni-and-priano-protein-herb-cheese-tortelloni-because",
+        "product": "Protein Carbonara Tortelloni and Protein Herb & Cheese Tortelloni",
+        "displayName": null,
+        "brand": "Priano",
+        "company": "ALDI",
+        "reason": "Potential to be contaminated with Clostridium botulinum",
+        "announcedDate": "2026-11-16",
+        "classification": null,
+        "retailers": [],
+        "states": [],
+        "distributionRaw": null,
+        "nationwide": false,
+        "countryOfOrigin": null,
+        "lotCodes": [],
+        "source": "fdaRss",
+        "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/aldi-recalls-priano-protein-carbonara-tortelloni-and-priano-protein-herb-cheese-tortelloni-because",
+        "confidence": "extracted",
+        "mergedFrom": [],
+        "headline": null,
+        "avoidLine": null
+      }
+    ]
+  },
+  {
+    "why": "same company but the products do not clearly match",
+    "scores": {
       "company": 1,
       "product": 0.25,
       "sharedProductTokens": 4,
