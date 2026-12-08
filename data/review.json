@@ -193,68 +193,6 @@
     "why": "same company but the products do not clearly match",
     "scores": {
       "company": 1,
-      "product": 0.25,
-      "sharedProductTokens": 4,
-      "reason": 0.3333333333333333,
-      "sharedLotCodes": 0,
-      "brandMatch": false
-    },
-    "records": [
-      {
-        "id": "openfda:h-0229-2027",
-        "product": "Fresh To You Sausage, Egg & Cheese Biscuit Sandwich, net weight. 4.6 oz (131g). Refrigerated breakfast sandwich sold to the general population, packaging is flexible clear film package. UPC 8 40549 30168 4. Manufactured By: RFR Renton, WA 98057.",
-        "displayName": null,
-        "brand": "",
-        "company": "Fresh & Ready Foods LLC",
-        "reason": "Possible Listeria monocytogenes contamination.",
-        "announcedDate": "2026-11-18",
-        "classification": "Class I",
-        "retailers": [],
-        "states": [
-          "Oregon",
-          "Washington"
-        ],
-        "distributionRaw": "Distributed in OR and WA",
-        "nationwide": false,
-        "countryOfOrigin": null,
-        "lotCodes": [
-          "Fresh Thru: 11/7 through 11/19"
-        ],
-        "source": "openfda",
-        "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0229-2027%22",
-        "confidence": "verified",
-        "mergedFrom": [],
-        "headline": null,
-        "avoidLine": null
-      },
-      {
-        "id": "fdaRss:fresh-ready-foods-llc-recalls-fresh-you-brand-sausage-egg-cheese-biscuit-sandwich-due-possible",
-        "product": "Sausage, Egg & Cheese Biscuit Sandwich",
-        "displayName": null,
-        "brand": "Fresh to You",
-        "company": "Fresh & Ready Foods LLC",
-        "reason": "Potential to be contaminated with Listeria monocytogenes.",
-        "announcedDate": "2026-11-08",
-        "classification": null,
-        "retailers": [],
-        "states": [],
-        "distributionRaw": null,
-        "nationwide": false,
-        "countryOfOrigin": null,
-        "lotCodes": [],
-        "source": "fdaRss",
-        "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/fresh-ready-foods-llc-recalls-fresh-you-brand-sausage-egg-cheese-biscuit-sandwich-due-possible",
-        "confidence": "extracted",
-        "mergedFrom": [],
-        "headline": null,
-        "avoidLine": null
-      }
-    ]
-  },
-  {
-    "why": "same company but the products do not clearly match",
-    "scores": {
-      "company": 1,
       "product": 0.4,
       "sharedProductTokens": 2,
       "reason": 0,
@@ -279,70 +217,6 @@
         "lotCodes": [],
         "source": "fdaRss",
         "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/fresh-ready-foods-llc-expands-recall-include-fresh-you-brand-sausage-egg-cheese-biscuit-sandwich-and",
-        "confidence": "extracted",
-        "mergedFrom": [],
-        "headline": null,
-        "avoidLine": null
-      },
-      {
-        "id": "fsis:pha-11142026",
-        "product": "9.5 oz Biscuit & Sausage Gravy",
-        "displayName": null,
-        "brand": "",
-        "company": "Fresh & Ready Foods LLC",
-        "reason": "Product Contamination",
-        "announcedDate": "2026-11-14",
-        "classification": "Public Health Alert",
-        "retailers": [],
-        "states": [
-          "Arkansas",
-          "Louisiana",
-          "Mississippi",
-          "Oklahoma",
-          "Tennessee",
-          "Texas"
-        ],
-        "distributionRaw": "Arkansas, Louisiana, Mississippi, Oklahoma, Tennessee, Texas",
-        "nationwide": false,
-        "countryOfOrigin": null,
-        "lotCodes": [],
-        "source": "fsis",
-        "sourceUrl": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-meat-and-poultry-products-containing-biscuits",
-        "confidence": "verified",
-        "mergedFrom": [],
-        "headline": null,
-        "avoidLine": null
-      }
-    ]
-  },
-  {
-    "why": "same company but the products do not clearly match",
-    "scores": {
-      "company": 1,
-      "product": 0.4,
-      "sharedProductTokens": 2,
-      "reason": 0,
-      "sharedLotCodes": 0,
-      "brandMatch": false
-    },
-    "records": [
-      {
-        "id": "fdaRss:fresh-ready-foods-llc-recalls-fresh-you-brand-sausage-egg-cheese-biscuit-sandwich-due-possible",
-        "product": "Sausage, Egg & Cheese Biscuit Sandwich",
-        "displayName": null,
-        "brand": "Fresh to You",
-        "company": "Fresh & Ready Foods LLC",
-        "reason": "Potential to be contaminated with Listeria monocytogenes.",
-        "announcedDate": "2026-11-08",
-        "classification": null,
-        "retailers": [],
-        "states": [],
-        "distributionRaw": null,
-        "nationwide": false,
-        "countryOfOrigin": null,
-        "lotCodes": [],
-        "source": "fdaRss",
-        "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/fresh-ready-foods-llc-recalls-fresh-you-brand-sausage-egg-cheese-biscuit-sandwich-due-possible",
         "confidence": "extracted",
         "mergedFrom": [],
         "headline": null,
