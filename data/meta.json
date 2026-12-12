@@ -3,14 +3,14 @@
     {
       "name": "openFDA",
       "reachable": true,
-      "note": "59 of 64 rows included",
-      "count": 59
+      "note": "46 of 49 rows included",
+      "count": 46
     },
     {
       "name": "FDA RSS",
       "reachable": true,
-      "note": "16 records; skipped 0 pet, 0 unparseable, 0 unreachable",
-      "count": 16
+      "note": "19 records; skipped 0 pet, 0 unparseable, 0 unreachable",
+      "count": 19
     },
     {
       "name": "FSIS",
