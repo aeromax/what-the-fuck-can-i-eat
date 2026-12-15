@@ -1,5 +1,27 @@
 [
   {
+    "id": "fdaRss:rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk",
+    "product": "Chocolate Bars",
+    "displayName": null,
+    "brand": "Rize",
+    "company": "South Prime Enterprises, DBA Rize of Hope",
+    "reason": "Contains undeclared milk",
+    "announcedDate": "2026-12-14",
+    "classification": null,
+    "retailers": [],
+    "states": [],
+    "distributionRaw": null,
+    "nationwide": false,
+    "countryOfOrigin": null,
+    "lotCodes": [],
+    "source": "fdaRss",
+    "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk",
+    "confidence": "extracted",
+    "mergedFrom": [],
+    "headline": null,
+    "avoidLine": null
+  },
+  {
     "id": "fdaRss:hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
     "product": "Yellow Dock Root",
     "displayName": null,
@@ -61,6 +83,193 @@
     "source": "fdaRss",
     "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
     "confidence": "extracted",
+    "mergedFrom": [],
+    "headline": null,
+    "avoidLine": null
+  },
+  {
+    "id": "openfda:h-0239-2027",
+    "product": "Fresh Location Edible Peanut Butter Cookie Dough Bites, 4.75 oz cup UPC 850036694694",
+    "displayName": null,
+    "brand": "",
+    "company": "The H.T. Hackney Company",
+    "reason": "Foreign object: potential metal shavings",
+    "announcedDate": "2026-12-09",
+    "classification": "Class II",
+    "retailers": [],
+    "states": [
+      "Illinois",
+      "Kentucky",
+      "Michigan",
+      "Missouri"
+    ],
+    "distributionRaw": "MI, IL, KY, MO",
+    "nationwide": false,
+    "countryOfOrigin": null,
+    "lotCodes": [
+      "Fresh by Dates between 11/13/26 to 12/31/26"
+    ],
+    "source": "openfda",
+    "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0239-2027%22",
+    "confidence": "verified",
+    "mergedFrom": [],
+    "headline": null,
+    "avoidLine": null
+  },
+  {
+    "id": "openfda:h-0246-2027",
+    "product": "Sausage, Egg and Cheese Biscuit,  Item 97007, 24 - 6.25 oz portions, Net Wt. 9.38 lbs.  Keep Frozen.  For Institutional Use Only.  UPC 10722652970070.  Packed by:  Buddy's Kitchen, Inc. Burnsville, MN  55337.",
+    "displayName": null,
+    "brand": "",
+    "company": "Buddy's Kitchen Inc",
+    "reason": "Potential Listeria monocytogenes contamination.",
+    "announcedDate": "2026-12-09",
+    "classification": "Class I",
+    "retailers": [],
+    "states": [
+      "Maine"
+    ],
+    "distributionRaw": "ME",
+    "nationwide": false,
+    "countryOfOrigin": null,
+    "lotCodes": [
+      "Lot Code:  04/16/2026, 05/11/2026, 05/27/2026, 06/03/2026, 06/15/2026, 06/26/2026, 07/20/2026, 09/23/2026, 09/24/2026, 09/25/2026, 10/07/2026, 10/23/2026."
+    ],
+    "source": "openfda",
+    "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0246-2027%22",
+    "confidence": "verified",
+    "mergedFrom": [],
+    "headline": null,
+    "avoidLine": null
+  },
+  {
+    "id": "openfda:h-0247-2027",
+    "product": "Aroma Joe's Sausage Cheddar - Sausage Egg and Cheddar Cheese on Buttermilk Biscuit, 24 count case of 6.25 oz. individually wrapped sandwiches, Net Wt. 9.38 LB, Item #: 7093747, UPC: 1024683900379, Keep Frozen / Perishable, MFG By: SK Food Group Groveport, OH 43125, distributed for institutional/foodservice use only",
+    "displayName": null,
+    "brand": "",
+    "company": "SK Food Group",
+    "reason": "Product contains biscuits that were recalled by the supplier due to potential Listeria monocytogenes contamination",
+    "announcedDate": "2026-12-09",
+    "classification": "Class I",
+    "retailers": [],
+    "states": [
+      "Virginia"
+    ],
+    "distributionRaw": "One distributor in VA",
+    "nationwide": false,
+    "countryOfOrigin": null,
+    "lotCodes": [
+      "Internal Lots: WO0287126S10, WO0292195S10 Customer Lots/Best By: 11/14/2026, 02/13/2027"
+    ],
+    "source": "openfda",
+    "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0247-2027%22",
+    "confidence": "verified",
+    "mergedFrom": [],
+    "headline": null,
+    "avoidLine": null
+  },
+  {
+    "id": "openfda:h-0248-2027",
+    "product": "Roasted Garlic Pesto ---Plastic Lid (primary packaging)--- ARMANINO Brand INGREDIENTS: Roasted Garlic, Canola Oil, Parmesan Cheese (pasteurized part skim cows' milk, cheese culture, salt, enzymes), Garlic, Water, Parsley, Salt, Sugar, Spices, Xanthan Gum, Nisin. Allergen Alert: Contains Milk NET WT. 30 OZ Mfg by Armanino Foods of Distinction, Inc., Hayward, CA 94544 UPC: 041622018073  Basil Pesto with Nuts ---Plastic Lid (primary packaging)--- ARMANINO Brand INGREDIENTS: Basil, Water, Olive Oil, Canola Oil, Parmesan Cheese (pasteurized part-skim cows, milk, cheese cultures, salt, enzymes), Garlic, Pine Nuts, Saltt, Citric Acid, Xanthan Gum.  Allergen Alert: Contains Milk and Tree Nuts. NET WT. 30 OZ Mfg by Armanino Foods of Distinction, Inc., Hayward, CA 94544 UPC: 041622018561  ---Cartons/cases (secondary packaging)--- Stick on Label: BASIL PESTO WITH NUTS UPC: 10041622018568 Cartons/cases: 3/30 oz. CONTAINERS Armanino Brand MFG. BY: ARMANINO FOODS OF DISTINCTION, INC., HAYWARD, CA 94544",
+    "displayName": null,
+    "brand": "",
+    "company": "Armanino Foods of Distinction, Inc.",
+    "reason": "Undeclared tree nuts (pine nuts).",
+    "announcedDate": "2026-12-09",
+    "classification": "Class I",
+    "retailers": [],
+    "states": [
+      "California",
+      "Illinois",
+      "Texas"
+    ],
+    "distributionRaw": "Domestic: CA, IL, TX. Foreign: Not applicable.",
+    "nationwide": false,
+    "countryOfOrigin": null,
+    "lotCodes": [
+      "Lot: C7250047 Best By: 01/31/28"
+    ],
+    "source": "openfda",
+    "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0248-2027%22",
+    "confidence": "verified",
+    "mergedFrom": [],
+    "headline": null,
+    "avoidLine": null
+  },
+  {
+    "id": "openfda:h-0249-2027",
+    "product": "Van Lang Foods Bacon, Egg and Cheese Biscuit Sandwich 4.5 oz., item number #332203, 50 count case, GTIN 00813945024945.  Packaged in trays with clear plastic bags; five trays per case, ten sandwiches per tray, 50 sandwiches total per case.",
+    "displayName": null,
+    "brand": "",
+    "company": "Van-Lang Enterprises, Inc.",
+    "reason": "Potential listeria monocytogenes contamination",
+    "announcedDate": "2026-12-09",
+    "classification": "Class II",
+    "retailers": [],
+    "states": [
+      "Illinois"
+    ],
+    "distributionRaw": "IL",
+    "nationwide": false,
+    "countryOfOrigin": null,
+    "lotCodes": [
+      "01/16/2026  02/26/2026  05/08/2026  05/20/2026  06/05/2026  06/16/2026  09/24/2026  10/23/2026  10/26/2026  11/09/2026"
+    ],
+    "source": "openfda",
+    "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0249-2027%22",
+    "confidence": "verified",
+    "mergedFrom": [],
+    "headline": null,
+    "avoidLine": null
+  },
+  {
+    "id": "openfda:h-0259-2027",
+    "product": "120/2.5 OZ SYS RDY SPLT BTRMLK BISC\tBaker's Source (Sysco)\t\t\tSYSCO READY SPLIT BUTTERMILK BISCUIT 144/2.25 OZ CON RS CLSC SIMP SPLT BIS\tConestoga (CHG)\t\t\tCONESTOGA REDUCED SODIUM CLASSIC SIMPLE SPLIT BISCUIT 144/2.25 OZ EL FRMS S SPLT BKD BISC\tEllington Farms (BEK)\t\t\tELLINGTON FARMS SIMPLE SPLIT BISCUIT 144/2.4 OZ SYS BKRSC RDY SPLT WFL BISC\tBaker's Source (Sysco)\t\t\tSYSCO BAKER'S SOURCE READY SPLIT WAFFLE BISCUIT 90/3.0 OZ GH SIMP SPLIT BM BISC\tGolden Harvest\t\t\tGOLDEN HARVEST SIMPLE SPLIT BUTTERMILK BISCUIT 144/2.25 OZ GH SS BM BKD BISC\tGolden Harvest\t\t\tGOLDEN HARVEST SIMPLE SPLIT BUTTERMILK PREPAKED BISCUIT 90/2.75 OZ GH GLD FLK SS BISC\tGolden Harvest\t\t\tGOLDEN HARVEST GOLDEN FLAKE SIMPLE SPLIT BISCUIT 75/3 OZ. CL BTR S-SPT BM BISC\tChef's Line (US Foods)\t\t\tCHEF'S LINE BUTTER SIMPLE SPLIT BUTTERMILK BISCUIT 144/2.5 OZ WENDY'S PRBKD BISC BUNDLE\tWendy's W\t\t\tWENDY'S PREBAKED BISCUIT BUNDLE 120/2.5 OZ SYS IMP BTRMLK BISC\tSysco\t\t\tSYSCO IMPERIAL BUTTERMILK BISCUIT 75/3 OZ. SYS BKRSC BTRMLK RDY SPLT BISC\tBaker's Source (Sysco)\t\t\tSYSCO BAKER'S SOURCE BUTTERMILK READY SPLIT BISCUIT 90/3.17 OZ BISCUIT PARBAKED FROZEN\tBaker's Source (Sysco)\t\t\tBISCUIT PARBAKED FROZEN 90/3 OZ. CONESTOGA SIM SPLT BTRMLK BISC\tConestoga (CHG)\t\t\tCONESTOGA SIMPLE SPLIT BUTTERMILK BISCUIT 144/2.25 OZ. TH PB BISC\tTim Horton's\t\t\tTIM HORTON'S PREBAKED BISCUIT 144/2.25 OZ 3\"  GH PRBK BISC\tGolden Harvest\t\t\tGOLDEN HARVEST PREBAKED BISCUIT 144/2.18 OZ 3\" DQ  BKD BIS\tDQ\t\t\tDAIRY QUEEN BAKED BISCUIT 144/2.1 OZ CON BTRMLK BISC\tConestoga (CHG)\t\t\tCONESTOGA BUTTERMILK BISCUIT 90/4''GOLDEN HARVEST SS BTMLK BISCUIT\tGolden Harvest\t\t\tGOLDEN HARVEST SIMPLE SPLIT BUTTERMILK BISCUIT 144/2.25 OZ GFS STH STL BAKED BISCUIT\tGordon Choice (GFS)\t\t\tGORDON FOOD SERVICE SOUTHERN STYLE BAKED BISCUIT 120/2.5 OZ GFS BUTTERMILK BAKED BISCUIT\tGordon Choice (GFS)\t\t\tGORDON FOOD SERVICE BUTTERMILK BAKED BISCUIT 120/2.0 OZ GFS BUTTERMILK BAKED BISCUIT\tGordon Choice (GFS)\t\t\tGORDON FOOD SERVICE BUTTERMILK BAKED BISCUIT 90/3.0 OZ PIONEER SS WFL BISC CS\tPioneer (CHG)\t\t\tPIONEER SIMPLE SPLIT WAFLE BISCUIT CASE 120/2.25 OZ SS YELLOW BONNET BKD BIS\tYellow Bonnet (SGC)\t\t\tSOUTHERN STYLE YELLOW BONNET BAKED BISCUIT 90/4.0 OZ PIO SS BAKED BISCUIT\tPioneer (CHG)\t\t\tPIONEER SIMPLE SPLIT BAKED BISCUIT 90/4.5 OZ PIONEER SS PREBAKE BISCUIT\tPioneer (CHG)\t\t\tPIONEER SIMPLE SPLIT PREBAKED BISCUIT 120/2.85 OZ PIONEER SS 1851 BM BISCUIT\tPioneer (CHG)\t\t\tPIONEER SIMPLE SPLIT 1851 BUTTERMILK BISCUIT 144/2.5 OZ PIONEER SS WFL BISC NEW\tPioneer (CHG)\t\t\tPIONEER SIMPLE SPLIT WAFFLE BISCUIT NEW 120/2.1 OZ CON BKD BISC\tConestoga (CHG)\t\t\tCONESTOGA BAKED BISCUIT 144/2.25 OZ CON SIMPLE SPLT BKD BISC\tConestoga (CHG)\t\t\tCONESTOGA SIMPLE SPLIT BAKED BISCUIT 90/3.0 OZ CON SIMP SPLIT BKD BISC\tConestoga (CHG)\t\t\tCONESTOGA SIMPLE SPLIT BAKED BISCUIT 210/1.8 OZ CON BKD BISC\tConestoga (CHG)\t\t\tCONESTOGA BAKED BISCUIT 144/2.25 OZ CHAMPS SS BISC\tChamps (PFS Brands)\t\t\tCHAMPS SIMPLE SPLIT BISCUIT 90/3.0 OZ GH PRBKD BISC\tGolden Harvest\t\t\tGOLDEN HARVEST PREBAKED BISCUIT 90/3.0 OZ WH SS BKD BISC\tWaffle House\t\t\tWAFFLE HOUSE SIMPLE SPLIT BAKED BISCUIT 120/2.1 OZ SYS BKR SRC BTRMLK BKD BISC\tBaker's Source (Sysco)\t\t\tSYSCO BAKER'S SOURCE BUTTERMILK BAKED BISCUIT 144/2.25 OZ SYS BKR SRC RDY SPL BKD BISC\tBaker's Source (Sysco)\t\t\tSYSCO BAKER'S SOURCE READY SPLIT BAKED BISCUIT  90/3.0 OZ GH SIMP SPLIT BM BISC 144/2.25 OZ GH SS BM BKD BISC 90/2.75 OZ GH GLD FLK SS BISC 75/3 OZ. CL BTR S-SPT BM BISC 144/2.5 OZ WENDY'S PRBKD BISC BUNDLE 120/2.5 OZ SYS IMP BTRMLK BISC 75/3 OZ. SYS BKRSC BTRMLK RDY SPLT BISC 90/3.17 OZ BISCUIT PARBAKED FROZEN 90/3 OZ. CONESTOGA SIM SPLT BTRMLK BISC 144/2.25 OZ. TH PB BISC 144/2.25 OZ 3\"  GH PRBK BISC 144/2.18 OZ 3\" DQ  BKD BIS 144/2.1 OZ CON BTRMLK BISC 90/4''GOLDEN HARVEST SS BTMLK BISCUIT 144/2.25 OZ GFS STH STL BAKED BISCUIT 120/2.5 OZ GFS BUTTERMILK BAKED BISCUIT 120/2.0 OZ GFS BUTTERMILK BAKED BISCUIT 90/3.0 OZ PIONEER SS WFL BISC CS 120/2.25 OZ SS YELLOW BONNET BKD BIS 90/4.0 OZ PIO SS BAKED BISCUIT 90/4.5 OZ PIONEER SS PREBAKE BIS",
+    "displayName": null,
+    "brand": "",
+    "company": "Pioneer Frozen Foods, LLC",
+    "reason": "Potential to be contaminated with Listeria monocytogenes",
+    "announcedDate": "2026-12-09",
+    "classification": "Class I",
+    "retailers": [],
+    "states": [
+      "Florida",
+      "Georgia",
+      "Tennessee"
+    ],
+    "distributionRaw": "FL, TN, GA",
+    "nationwide": false,
+    "countryOfOrigin": null,
+    "lotCodes": [
+      "The recalled frozen biscuits were produced at C.H. Guenther s Dallas, TX facility between November 1, 2025 through October 31, 2026."
+    ],
+    "source": "openfda",
+    "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0259-2027%22",
+    "confidence": "verified",
+    "mergedFrom": [],
+    "headline": null,
+    "avoidLine": null
+  },
+  {
+    "id": "openfda:n/a",
+    "product": "United Nutra Superior Formulations Pre-Formance Black Extreme Preworkout powder 390 gm, Fruit Smoothie, UPC 725272730843",
+    "displayName": null,
+    "brand": "",
+    "company": "Advanced Nutritional Supplements LLC",
+    "reason": "Product  contains 1,4-dimethylamylamine, or DMAA, not listed on the product label",
+    "announcedDate": "2026-12-09",
+    "classification": null,
+    "retailers": [],
+    "states": [],
+    "distributionRaw": "Nationwide via internet sales. Products were also sold via their retail store.",
+    "nationwide": true,
+    "countryOfOrigin": null,
+    "lotCodes": [
+      "Lot 55R40"
+    ],
+    "source": "openfda",
+    "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22N%2FA%22",
+    "confidence": "verified",
     "mergedFrom": [],
     "headline": null,
     "avoidLine": null
@@ -2079,35 +2288,6 @@
         "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/aldi-recalls-priano-protein-carbonara-tortelloni-and-priano-protein-herb-cheese-tortelloni-because"
       }
     ],
-    "headline": null,
-    "avoidLine": null
-  },
-  {
-    "id": "fsis:pha-11142026",
-    "product": "9.5 oz Biscuit & Sausage Gravy",
-    "displayName": null,
-    "brand": "",
-    "company": "Fresh & Ready Foods LLC",
-    "reason": "Product Contamination",
-    "announcedDate": "2026-11-14",
-    "classification": "Public Health Alert",
-    "retailers": [],
-    "states": [
-      "Arkansas",
-      "Louisiana",
-      "Mississippi",
-      "Oklahoma",
-      "Tennessee",
-      "Texas"
-    ],
-    "distributionRaw": "Arkansas, Louisiana, Mississippi, Oklahoma, Tennessee, Texas",
-    "nationwide": false,
-    "countryOfOrigin": null,
-    "lotCodes": [],
-    "source": "fsis",
-    "sourceUrl": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-meat-and-poultry-products-containing-biscuits",
-    "confidence": "verified",
-    "mergedFrom": [],
     "headline": null,
     "avoidLine": null
   }
