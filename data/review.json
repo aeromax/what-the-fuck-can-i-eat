@@ -67,65 +67,6 @@
     "why": "same company but the products do not clearly match",
     "scores": {
       "company": 1,
-      "product": 0.3333333333333333,
-      "sharedProductTokens": 4,
-      "reason": 0.5,
-      "sharedLotCodes": 0,
-      "brandMatch": false
-    },
-    "records": [
-      {
-        "id": "openfda:n/a",
-        "product": "United Nutra Superior Formulations Pre-Formance Black Extreme Preworkout powder 390 gm, Fruit Smoothie, UPC 725272730843",
-        "displayName": null,
-        "brand": "",
-        "company": "Advanced Nutritional Supplements LLC",
-        "reason": "Product  contains 1,4-dimethylamylamine, or DMAA, not listed on the product label",
-        "announcedDate": "2026-12-09",
-        "classification": null,
-        "retailers": [],
-        "states": [],
-        "distributionRaw": "Nationwide via internet sales. Products were also sold via their retail store.",
-        "nationwide": true,
-        "countryOfOrigin": null,
-        "lotCodes": [
-          "Lot 55R40"
-        ],
-        "source": "openfda",
-        "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22N%2FA%22",
-        "confidence": "verified",
-        "mergedFrom": [],
-        "headline": null,
-        "avoidLine": null
-      },
-      {
-        "id": "fdaRss:advanced-nutritional-supplements-llc-issues-nationwide-recall-pre-formance-black-due-undeclared-dmaa",
-        "product": "PRE-FORMANCE BLACK Extreme Preworkout",
-        "displayName": null,
-        "brand": "Advanced Nutritional Supplements LLC",
-        "company": "Advanced Nutritional Supplements LLC",
-        "reason": "Undeclared DMAA (1,4-dimethylamylamine)",
-        "announcedDate": "2026-11-25",
-        "classification": null,
-        "retailers": [],
-        "states": [],
-        "distributionRaw": null,
-        "nationwide": false,
-        "countryOfOrigin": null,
-        "lotCodes": [],
-        "source": "fdaRss",
-        "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/advanced-nutritional-supplements-llc-issues-nationwide-recall-pre-formance-black-due-undeclared-dmaa",
-        "confidence": "extracted",
-        "mergedFrom": [],
-        "headline": null,
-        "avoidLine": null
-      }
-    ]
-  },
-  {
-    "why": "same company but the products do not clearly match",
-    "scores": {
-      "company": 1,
       "product": 0.375,
       "sharedProductTokens": 3,
       "reason": 0.2222222222222222,
