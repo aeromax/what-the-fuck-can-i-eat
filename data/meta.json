@@ -9,8 +9,8 @@
     {
       "name": "FDA RSS",
       "reachable": true,
-      "note": "19 records; skipped 1 pet, 0 unparseable, 0 unreachable",
-      "count": 19
+      "note": "1 records; skipped 0 pet, 17 unparseable, 0 unreachable",
+      "count": 1
     },
     {
       "name": "FSIS",
