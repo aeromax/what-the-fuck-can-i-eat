@@ -1,22 +1,31 @@
 [
   {
-    "id": "fdaRss:flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
-    "product": "Multiple types of bread loaves",
+    "id": "fsis:pha-12182026-001",
+    "product": "16-oz. Sealed trays of refrigerated “Trader Joe’s Traditional Meatloaf in a Classic Tomato Sauce” with “USE BY” dates of 11/15/2026, 11/22/2026, 11/26/2026, 12/06/2026, 12/13/2026, 12/20/2026, 12/27/2026, 01/03/2027, 01/10/2027 and 01/17/2027.",
     "displayName": null,
-    "brand": "Country Kitchen, Dave’s Killer Bread, Great Value, Hannaford, Harris Teeter, L’Oven Fresh, Nature’s Own",
-    "company": "Flowers Foods, Inc.",
-    "reason": "Potential presence of aluminum metal fragments",
-    "announcedDate": "2026-12-14",
-    "classification": null,
+    "brand": "",
+    "company": "Roth Premium Foods, LLC",
+    "reason": "Misbranding; Unreported Allergens",
+    "announcedDate": "2026-12-18",
+    "classification": "Public Health Alert",
     "retailers": [],
-    "states": [],
-    "distributionRaw": null,
+    "states": [
+      "Arizona",
+      "Arkansas",
+      "Colorado",
+      "Kansas",
+      "Louisiana",
+      "New Mexico",
+      "Oklahoma",
+      "Texas"
+    ],
+    "distributionRaw": "Arizona, Arkansas, Colorado, Kansas, Louisiana, New Mexico, Oklahoma, Texas",
     "nationwide": false,
     "countryOfOrigin": null,
     "lotCodes": [],
-    "source": "fdaRss",
-    "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
-    "confidence": "extracted",
+    "source": "fsis",
+    "sourceUrl": "https://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-ready-eat-meatloaf-products-due-misbranding-and",
+    "confidence": "verified",
     "mergedFrom": [],
     "headline": null,
     "avoidLine": null
@@ -209,7 +218,7 @@
     "avoidLine": null
   },
   {
-    "id": "fsis:pha-120222025-001",
+    "id": "fsis:pha-120222026-001",
     "product": "• 12-oz. plastic vacuum-sealed packages with a cardboard label containing “SAUSAGES BY amylu ORGANIC Chicken Sausages Sweet Italian” and “USE OR FREEZE BY: 02/04/2027” printed on the plastic packaging.",
     "displayName": null,
     "brand": "",
@@ -1635,271 +1644,6 @@
     "lotCodes": [],
     "source": "fsis",
     "sourceUrl": "https://www.fsis.usda.gov/recalls-alerts/brett-anthony-foods-recalls-frozen-fully-cooked-cheeseburger-products-due",
-    "confidence": "verified",
-    "mergedFrom": [],
-    "headline": null,
-    "avoidLine": null
-  },
-  {
-    "id": "openfda:h-0198-2027",
-    "product": "Cold Smoked Sprats, 5 lbs.",
-    "displayName": null,
-    "brand": "",
-    "company": "D & M Smoked Fish, Inc.",
-    "reason": "May be contaminated with Clostridium botulinum",
-    "announcedDate": "2026-11-18",
-    "classification": "Class I",
-    "retailers": [],
-    "states": [
-      "New Jersey",
-      "New York",
-      "Pennsylvania"
-    ],
-    "distributionRaw": "NY, NJ, PA",
-    "nationwide": false,
-    "countryOfOrigin": null,
-    "lotCodes": [
-      "all lots recalled but include lots: 9/2 Lot 244, 9/7 Lot 247,9/8 Lot 250, 9/9 Lot 251, 9/14 Lot 254, 9/15 Lot 257"
-    ],
-    "source": "openfda",
-    "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0198-2027%22",
-    "confidence": "verified",
-    "mergedFrom": [],
-    "headline": null,
-    "avoidLine": null
-  },
-  {
-    "id": "openfda:h-0200-2027",
-    "product": "Country Creek Acres Alfalfa Sprout Seeds packed in a clear and silver poly bag, 16 oz, with a white adhesive label and green, yellow and blue lettering, packed in 2 oz, 4 oz, 8 oz, and/or 16 oz packages",
-    "displayName": null,
-    "brand": "",
-    "company": "Country Creek LLC",
-    "reason": "Products contain seed recalled from the supplier and may be contaminated with E. coli and/or Salmonella",
-    "announcedDate": "2026-11-18",
-    "classification": "Class I",
-    "retailers": [],
-    "states": [],
-    "distributionRaw": "E-commerce customers located nationwide",
-    "nationwide": true,
-    "countryOfOrigin": null,
-    "lotCodes": [
-      "No code information provided"
-    ],
-    "source": "openfda",
-    "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0200-2027%22",
-    "confidence": "verified",
-    "mergedFrom": [],
-    "headline": null,
-    "avoidLine": null
-  },
-  {
-    "id": "openfda:h-0201-2027",
-    "product": "NAGAI SOYEAT GREEN branded soy paper wrap; 10- 2.5OZ containers in vacuumed sealed containers.  UPC: 0 11152 64246 8",
-    "displayName": null,
-    "brand": "",
-    "company": "J F C International Inc",
-    "reason": "Undeclared Yellow#5",
-    "announcedDate": "2026-11-18",
-    "classification": "Class II",
-    "retailers": [],
-    "states": [],
-    "distributionRaw": "Product was distributed to 267 different customers nationwide. Product was primarily distributed to food service and restaurants with limited sales to deli type customers.",
-    "nationwide": true,
-    "countryOfOrigin": null,
-    "lotCodes": [
-      "All lots within expiration date"
-    ],
-    "source": "openfda",
-    "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0201-2027%22",
-    "confidence": "verified",
-    "mergedFrom": [],
-    "headline": null,
-    "avoidLine": null
-  },
-  {
-    "id": "openfda:h-0203-2027",
-    "product": "Ground Up Nut Butter Cups filled with Almond & Cashew Butter Dark Chocolate Two Pack. Net wt. 1.9oz.  Each paper box consists two cups wrapped in one sealed cellophane pack inside. UPC 8 50017 63722 1. Distributed By: Ground Up PDX 657 SE Yamhill St. Portland, OR 97214.",
-    "displayName": null,
-    "brand": "",
-    "company": "Breath of Fresh Air PDX LLC",
-    "reason": "Foreign material: plastic fiber",
-    "announcedDate": "2026-11-18",
-    "classification": "Class II",
-    "retailers": [],
-    "states": [
-      "Oregon"
-    ],
-    "distributionRaw": "Product was distributed in Oregon and sold nationwide through online orders.",
-    "nationwide": true,
-    "countryOfOrigin": null,
-    "lotCodes": [
-      "Lot code: 10/2027 Best By: 10/2027"
-    ],
-    "source": "openfda",
-    "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0203-2027%22",
-    "confidence": "verified",
-    "mergedFrom": [],
-    "headline": null,
-    "avoidLine": null
-  },
-  {
-    "id": "openfda:h-0205-2027",
-    "product": "Mana Bakery Peperecha, 8 oz., with UPC: 8-5000973405-1.",
-    "displayName": null,
-    "brand": "",
-    "company": "Mana Bakery",
-    "reason": "Contains undeclared color (FD&C Yellow 5)",
-    "announcedDate": "2026-11-18",
-    "classification": "Class II",
-    "retailers": [],
-    "states": [
-      "Connecticut",
-      "New Jersey",
-      "New York"
-    ],
-    "distributionRaw": "NJ, NY, CT",
-    "nationwide": false,
-    "countryOfOrigin": null,
-    "lotCodes": [
-      "Lot/Unit Numbers: 34051p"
-    ],
-    "source": "openfda",
-    "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0205-2027%22",
-    "confidence": "verified",
-    "mergedFrom": [],
-    "headline": null,
-    "avoidLine": null
-  },
-  {
-    "id": "openfda:h-0206-2027",
-    "product": "Brad's Crunchy Kale Radical Ranch, 2 oz (57g) bags with UPC UPC 813104020726.",
-    "displayName": null,
-    "brand": "",
-    "company": "Snack Right Super Foods, Inc.",
-    "reason": "Products may contain elevated levels of thallium",
-    "announcedDate": "2026-11-18",
-    "classification": "Class II",
-    "retailers": [],
-    "states": [
-      "Illinois",
-      "Rhode Island"
-    ],
-    "distributionRaw": "The product was distributed to the following States:  IL and RI",
-    "nationwide": false,
-    "countryOfOrigin": null,
-    "lotCodes": [
-      "Lot 29425-1"
-    ],
-    "source": "openfda",
-    "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0206-2027%22",
-    "confidence": "verified",
-    "mergedFrom": [],
-    "headline": null,
-    "avoidLine": null
-  },
-  {
-    "id": "openfda:h-0207-2027",
-    "product": "Brad's Veggie Chips Kale, 3 oz (85g) bags with UPC UPC 854615002054.",
-    "displayName": null,
-    "brand": "",
-    "company": "Snack Right Super Foods, Inc.",
-    "reason": "Products may contain elevated levels of thallium",
-    "announcedDate": "2026-11-18",
-    "classification": "Class II",
-    "retailers": [],
-    "states": [
-      "Illinois",
-      "Rhode Island"
-    ],
-    "distributionRaw": "The product was distributed to the following States:  IL and RI",
-    "nationwide": false,
-    "countryOfOrigin": null,
-    "lotCodes": [
-      "Lots 33225-3, 33325-2, 33425-1 and 33525-1"
-    ],
-    "source": "openfda",
-    "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0207-2027%22",
-    "confidence": "verified",
-    "mergedFrom": [],
-    "headline": null,
-    "avoidLine": null
-  },
-  {
-    "id": "openfda:h-0208-2027",
-    "product": "Brad's Crunchy Kale Original, 2 oz (57g) bags with UPC 813104021679.",
-    "displayName": null,
-    "brand": "",
-    "company": "Snack Right Super Foods, Inc.",
-    "reason": "Products may contain elevated levels of thallium",
-    "announcedDate": "2026-11-18",
-    "classification": "Class II",
-    "retailers": [],
-    "states": [
-      "Illinois",
-      "Rhode Island"
-    ],
-    "distributionRaw": "The product was distributed to the following States:  IL and RI",
-    "nationwide": false,
-    "countryOfOrigin": null,
-    "lotCodes": [
-      "Lots 33525-1, 33525-2, 33525-3, 34525-1 and 35125-2"
-    ],
-    "source": "openfda",
-    "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0208-2027%22",
-    "confidence": "verified",
-    "mergedFrom": [],
-    "headline": null,
-    "avoidLine": null
-  },
-  {
-    "id": "openfda:h-0209-2027",
-    "product": "Brad's Crunchy Kale, Cheeze It Up, 2 oz (57g) bags with UPC 813104021877.",
-    "displayName": null,
-    "brand": "",
-    "company": "Snack Right Super Foods, Inc.",
-    "reason": "Products may contain elevated levels of thallium",
-    "announcedDate": "2026-11-18",
-    "classification": "Class II",
-    "retailers": [],
-    "states": [
-      "Illinois",
-      "Rhode Island"
-    ],
-    "distributionRaw": "The product was distributed to the following States:  IL and RI",
-    "nationwide": false,
-    "countryOfOrigin": null,
-    "lotCodes": [
-      "Lot 35025-3"
-    ],
-    "source": "openfda",
-    "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0209-2027%22",
-    "confidence": "verified",
-    "mergedFrom": [],
-    "headline": null,
-    "avoidLine": null
-  },
-  {
-    "id": "openfda:h-0229-2027",
-    "product": "Fresh To You Sausage, Egg & Cheese Biscuit Sandwich, net weight. 4.6 oz (131g). Refrigerated breakfast sandwich sold to the general population, packaging is flexible clear film package. UPC 8 40549 30168 4. Manufactured By: RFR Renton, WA 98057.",
-    "displayName": null,
-    "brand": "",
-    "company": "Fresh & Ready Foods LLC",
-    "reason": "Possible Listeria monocytogenes contamination.",
-    "announcedDate": "2026-11-18",
-    "classification": "Class I",
-    "retailers": [],
-    "states": [
-      "Oregon",
-      "Washington"
-    ],
-    "distributionRaw": "Distributed in OR and WA",
-    "nationwide": false,
-    "countryOfOrigin": null,
-    "lotCodes": [
-      "Fresh Thru: 11/7 through 11/19"
-    ],
-    "source": "openfda",
-    "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0229-2027%22",
     "confidence": "verified",
     "mergedFrom": [],
     "headline": null,
