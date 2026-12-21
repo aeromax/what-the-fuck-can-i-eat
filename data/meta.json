@@ -8,8 +8,8 @@
     },
     {
       "name": "FDA RSS",
-      "reachable": true,
-      "note": "WARNING: RSS yielded no usable records from 20 feed items",
+      "reachable": false,
+      "note": "HTTP 401",
       "count": 0
     },
     {
