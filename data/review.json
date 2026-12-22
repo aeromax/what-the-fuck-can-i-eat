@@ -1,1 +1,138 @@
-[]
+[
+  {
+    "why": "same company but the products do not clearly match",
+    "scores": {
+      "company": 1,
+      "product": 0.2,
+      "sharedProductTokens": 2,
+      "reason": 0.5,
+      "sharedLotCodes": 0,
+      "brandMatch": false
+    },
+    "records": [
+      {
+        "id": "openfda:h-0290-2027",
+        "product": "Chocolate Fudge, Abdallah Candies, Net Wt. 8oz (227g).  UPC 7 66684-00635 5.  Abdallah Candies, Apple Valley, MN  55124.",
+        "displayName": null,
+        "brand": "",
+        "company": "Abdallah Incorporated",
+        "reason": "Undeclared allergen (walnuts).",
+        "announcedDate": "2026-12-16",
+        "classification": "Class II",
+        "retailers": [],
+        "states": [
+          "Arizona",
+          "California",
+          "Colorado",
+          "Connecticut",
+          "Florida",
+          "Kansas",
+          "Michigan",
+          "Minnesota",
+          "Missouri",
+          "New Hampshire",
+          "New York",
+          "North Dakota",
+          "Oklahoma",
+          "Texas",
+          "Wyoming"
+        ],
+        "distributionRaw": "AZ, CA, CO, CT, FL, KS, MN, MI, MO, ND, NH, NY, OK, TX, WY.",
+        "nationwide": false,
+        "countryOfOrigin": null,
+        "lotCodes": [
+          "Lot  0BE1    Sell By:  05/22/2027"
+        ],
+        "source": "openfda",
+        "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0290-2027%22",
+        "confidence": "verified",
+        "mergedFrom": [],
+        "headline": null,
+        "avoidLine": null
+      },
+      {
+        "id": "fdaRss:abdallah-candies-issues-voluntary-recall-plain-chocolate-fudge-due-undeclared-allergen",
+        "product": "Plain Chocolate Fudge",
+        "displayName": null,
+        "brand": "Abdallah Candies",
+        "company": "Abdallah Candies",
+        "reason": "Undeclared walnut allergen",
+        "announcedDate": "2026-11-27",
+        "classification": null,
+        "retailers": [],
+        "states": [],
+        "distributionRaw": null,
+        "nationwide": false,
+        "countryOfOrigin": null,
+        "lotCodes": [],
+        "source": "fdaRss",
+        "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abdallah-candies-issues-voluntary-recall-plain-chocolate-fudge-due-undeclared-allergen",
+        "confidence": "extracted",
+        "mergedFrom": [],
+        "headline": null,
+        "avoidLine": null
+      }
+    ]
+  },
+  {
+    "why": "same company but the products do not clearly match",
+    "scores": {
+      "company": 0.6666666666666666,
+      "product": 0,
+      "sharedProductTokens": 0,
+      "reason": 0,
+      "sharedLotCodes": 0,
+      "brandMatch": false
+    },
+    "records": [
+      {
+        "id": "openfda:h-0246-2027",
+        "product": "Sausage, Egg and Cheese Biscuit,  Item 97007, 24 - 6.25 oz portions, Net Wt. 9.38 lbs.  Keep Frozen.  For Institutional Use Only.  UPC 10722652970070.  Packed by:  Buddy's Kitchen, Inc. Burnsville, MN  55337.",
+        "displayName": null,
+        "brand": "",
+        "company": "Buddy's Kitchen Inc",
+        "reason": "Potential Listeria monocytogenes contamination.",
+        "announcedDate": "2026-12-09",
+        "classification": "Class I",
+        "retailers": [],
+        "states": [
+          "Maine"
+        ],
+        "distributionRaw": "ME",
+        "nationwide": false,
+        "countryOfOrigin": null,
+        "lotCodes": [
+          "Lot Code:  04/16/2026, 05/11/2026, 05/27/2026, 06/03/2026, 06/15/2026, 06/26/2026, 07/20/2026, 09/23/2026, 09/24/2026, 09/25/2026, 10/07/2026, 10/23/2026."
+        ],
+        "source": "openfda",
+        "sourceUrl": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0246-2027%22",
+        "confidence": "verified",
+        "mergedFrom": [],
+        "headline": null,
+        "avoidLine": null
+      },
+      {
+        "id": "fdaRss:amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
+        "product": "Breakfast Tofu Scramble Wrap",
+        "displayName": null,
+        "brand": "Amy’s",
+        "company": "Amy’s Kitchen",
+        "reason": "May contain undeclared milk.",
+        "announcedDate": "2026-12-15",
+        "classification": null,
+        "retailers": [],
+        "states": [],
+        "distributionRaw": null,
+        "nationwide": false,
+        "countryOfOrigin": null,
+        "lotCodes": [],
+        "source": "fdaRss",
+        "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
+        "confidence": "extracted",
+        "mergedFrom": [],
+        "headline": null,
+        "avoidLine": null
+      }
+    ]
+  }
+]
