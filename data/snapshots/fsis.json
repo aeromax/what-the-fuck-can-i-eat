@@ -1,5 +1,34 @@
 [
  {
+  "field_title": "FSIS Issues Public Health Alert For Bean, Rice &amp; Cheese Burrito Product That May Contain Turkey Breakfast Burrito Filling and An Undeclared Allergen",
+  "field_recall_number": "PHA-12222026-01",
+  "field_recall_url": "http://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-bean-rice-cheese-burrito-product-may-contain-turkey",
+  "field_recall_classification": "Public Health Alert",
+  "field_recall_date": "2026-12-22",
+  "langcode": "English",
+  "field_active_notice": "True",
+  "field_summary": "<p><strong>WASHINGTON, Dec. 22, 2026 –</strong> The U.S. Department of Agriculture’s Food Safety and Inspection Service (FSIS) is issuing a public health alert for a bean, rice &amp; cheese burrito product due to misbranding and an undeclared allergen. The product labeled as “bean, rice &amp; cheese burritos” may actually contain a turkey and spinach breakfast burrito that contains egg, a known allergen, which is not declared on the product label. &nbsp;FSIS is issuing this public health alert to ensure that consumers with allergies to egg products are aware that this product should not be consumed.&nbsp;A recall was not requested because the products are no longer available for purchase.</p>\n<p>The impacted products were produced on Aug. 24, 2026. The following product is subject to the public health alert [<a href=\"/sites/default/files/food_label_pdf/2026-12/PHA-12222026-01-Labels.pdf\">view labels</a>]:</p>\n<ul type=\"disc\">\n<li>12 oz. plastic wrapped trays of two frozen “TRADER JOE’S BEAN, RICE &amp; CHEESE BURRITOS” with a “BEST IF USED BY” date of 08/24/27 A.</li>\n</ul>\n<p>These items were shipped to retail locations nationwide.</p>\n<p>The problem was discovered after a consumer identified a turkey &amp; spinach breakfast burrito in a package labeled as \"TRADER JOE’S&nbsp;BEAN, RICE &amp; CHEESE BURRITOS\". The consumer reported the issue to the company, and the company notified FSIS.&nbsp;</p>\n<p>There have been no confirmed reports of adverse reactions due to consumption of these products. Anyone concerned about a reaction should contact a health care provider.&nbsp;</p>\n<p>FSIS is concerned that some products may be in consumers’ freezers.&nbsp;Consumers who have purchased these products are urged not to consume them. These products should be thrown away or returned to the place of purchase.</p>\n<p>Media and consumers with questions regarding the public health alert can contact Ron Borchard, Vice President &amp; Chief Sales Officer, Cedarlane Foods, at 925-872-2286 or <a href=\"mailto:rborchard@cedarlanefoods.com\">rborchard@cedarlanefoods.com</a>.</p>\n<p>Consumers with food safety questions can call the toll-free USDA Meat and Poultry Hotline at 888-MPHotline (888-674-6854) or send a question via email to&nbsp;<a href=\"mailto:MPHotline@usda.gov\">MPHotline@usda.gov</a>.&nbsp;For consumers that need to report a problem with a meat, poultry, or egg product, the online Electronic Consumer Complaint Monitoring System can be accessed 24 hours a day at&nbsp;<a href=\"https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Ffoodcomplaint.fsis.usda.gov%2FeCCF%2F&amp;data=05%7C01%7CMelissa.Cordell%40usda.gov%7C2ffd2d584176447889ea08dbb48bd749%7Ced5b36e701ee4ebc867ee03cfa0d4697%7C1%7C0%7C638302284933732023%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&amp;sdata=Jx%2BVgXbvTA0YVfEYBwKrSu9MQne%2BUQZ3bT04yRxlrAI%3D&amp;reserved=0\">https://foodcomplaint.fsis.usda.gov/eCCF/</a>.</p>\n",
+  "field_recall_reason": [
+   "Misbranding"
+  ],
+  "field_states": [
+   "Nationwide"
+  ],
+  "field_product_items": [
+   "• 12 oz. plastic wrapped trays of two frozen “TRADER JOE’S BEAN, RICE &amp; CHEESE BURRITOS” with a “BEST IF USED BY” date of 08/24/27 A."
+  ],
+  "field_establishment": [],
+  "field_labels": [
+   "PHA-12222026-01-Labels.pdf"
+  ],
+  "field_distro_list": [],
+  "field_processing": [
+   "Fully Cooked - Not Shelf Stable"
+  ],
+  "field_recall_type": "Public Health Alert",
+  "field_year": "2026"
+ },
+ {
   "field_title": "FSIS Issues Public Health Alert for Ready-To-Eat Meatloaf Products due to Misbranding and Undeclared Allergens",
   "field_recall_number": "PHA-12182026-001",
   "field_recall_url": "http://www.fsis.usda.gov/recalls-alerts/fsis-issues-public-health-alert-ready-eat-meatloaf-products-due-misbranding-and",
