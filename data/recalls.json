@@ -1434,32 +1434,6 @@
     "avoidLine": null
   },
   {
-    "id": "fsis:029-2026",
-    "product": "• 5oz (142g) pouches of BRUSHY CREEK Hot Chicken Vienna Sausage in Chicken Broth and expiration dates of 10DEC2027, 19MAY2028, 22JUN2028, 22JUL2028, and 23JUL2028 on the product. • 5oz (142g) pouches of BRUSHY CREEK Chicken Vienna Sausage in Chicken Broth and an expiration date listed as 11DEC2027 on the product. • 5oz (142g) cans of AMERICAN VALLEY Chicken Vienna Sausage in Chicken Broth and expiration dates listed as (DD/MM/YR) 10/12/2028, 11/12/2028, 19/05/2029, 22/07/2029, 23/07/2029 on the can. • 5oz (142g) cans of AMERICAN GARDEN Chicken Vienna sausage in Chicken Broth and expiration dates listed as (DD/MM/YR) 10/12/2027, 18/05/2028, 19/05/2028, and 22/06/2028 on the can.",
-    "displayName": null,
-    "brand": "",
-    "company": "Century Packing Corp.",
-    "reason": "Import Violation",
-    "announcedDate": "2026-12-02",
-    "classification": "Class I",
-    "retailers": [],
-    "states": [
-      "Maryland",
-      "Missouri",
-      "Texas"
-    ],
-    "distributionRaw": "Maryland, Missouri, Texas",
-    "nationwide": false,
-    "countryOfOrigin": null,
-    "lotCodes": [],
-    "source": "fsis",
-    "sourceUrl": "https://www.fsis.usda.gov/recalls-alerts/century-packing-corp-recalls-chicken-vienna-sausage-products-containing-ineligible",
-    "confidence": "verified",
-    "mergedFrom": [],
-    "headline": null,
-    "avoidLine": null
-  },
-  {
     "id": "openfda:event-100384-e6db1f13",
     "product": "The Republic of Tea Decaf Comfort and Joy Holiday Spice Blend Net Weight 2.8oz, 50 teabag tin. UPC  742676401100",
     "displayName": null,
